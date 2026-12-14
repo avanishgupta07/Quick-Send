@@ -1,22 +1,37 @@
-<h1>QuickSend</h2>
+# Quick-Send
 
-QuickSend is a file-sharing application that allows users to upload files and generate shareable links. Recipients can then download the files using the provided link.
-<h4>Features</h4>
+A file-sharing web application for uploading files and sharing them through generated links.
 
-Single-page application for a seamless user experience
-Fast and responsive interface built with React.js
-Efficient file uploading and link generation
-Easy file download for recipients
+## Overview
 
-<h4>Technologies Used</h4>
+Quick-Send is organised as a client/server application. The repository includes a React client and a Node.js/Express server, with MongoDB identified as the application database in the original project documentation.
 
-Frontend: React.js
-</br>
-Backend: Node.js & Express.js
-</br>
-Database: MongoDB
+## Features
 
+- Upload files through a web interface.
+- Generate shareable links for uploaded files.
+- Allow recipients to download shared files.
+- Single-page client experience built with React.
 
-<img width="928" alt="image" src="https://github.com/user-attachments/assets/b0c86671-c1f0-47f8-8d48-33eec66d2647">
-<img width="917" alt="image" src="https://github.com/user-attachments/assets/9b07cef9-d8a8-4f8e-88e6-90ac914ac1f2">
+## Technology
 
+- **Client:** React
+- **Server:** Node.js, Express
+- **Database:** MongoDB
+
+## Repository layout
+
+- `client/` — frontend application
+- `server/` — backend application
+
+## Screenshots
+
+The original project screenshots are retained below.
+
+![Quick-Send upload interface](https://github.com/user-attachments/assets/b0c86671-c1f0-47f8-8d48-33eec66d2647)
+
+![Quick-Send sharing interface](https://github.com/user-attachments/assets/9b07cef9-d8a8-4f8e-88e6-90ac914ac1f2)
+
+## Notes
+
+Setup commands and environment variables are intentionally not guessed here. Check the client and server folders for their respective package manifests and configuration requirements before running the application.
